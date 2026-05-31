@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\lab\ooplab\build\_deps\nlohmann_json-subbuild\CMakeFiles\d3bb17a1693d5fbd6823e2ebc2776405\nlohmann_json-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\lab\ooplab\build\_deps\nlohmann_json-subbuild\CMakeFiles\d3bb17a1693d5fbd6823e2ebc2776405\nlohmann_json-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\lab\ooplab\build\_deps\nlohmann_json-subbuild\CMakeFiles\d3bb17a1693d5fbd6823e2ebc2776405\nlohmann_json-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\lab\ooplab\build\_deps\nlohmann_json-subbuild\CMakeFiles\d3bb17a1693d5fbd6823e2ebc2776405\nlohmann_json-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\lab\ooplab\build\_deps\nlohmann_json-subbuild\CMakeFiles\d3bb17a1693d5fbd6823e2ebc2776405\nlohmann_json-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\lab\ooplab\build\_deps\nlohmann_json-subbuild\CMakeFiles\d3bb17a1693d5fbd6823e2ebc2776405\nlohmann_json-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\lab\ooplab\build\_deps\nlohmann_json-subbuild\CMakeFiles\d3bb17a1693d5fbd6823e2ebc2776405\nlohmann_json-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\lab\ooplab\build\_deps\nlohmann_json-subbuild\CMakeFiles\d3bb17a1693d5fbd6823e2ebc2776405\nlohmann_json-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\lab\ooplab\build\_deps\nlohmann_json-subbuild\CMakeFiles\d181908d9637d59aebd51204418a0fd0\nlohmann_json-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\lab\ooplab\build\_deps\nlohmann_json-subbuild\CMakeFiles\e2922acb23372f8a84854b97ce64771f\nlohmann_json-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\lab\ooplab\build\_deps\nlohmann_json-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="D:\lab\ooplab\build\_deps\nlohmann_json-subbuild\CMakeFiles\nlohmann_json-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{6A998237-F89D-35B3-A8EC-916F96E88A12}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

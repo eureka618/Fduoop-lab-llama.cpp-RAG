@@ -1,0 +1,9 @@
+D:\lab\ooplab\src\main.cc;D:\lab\ooplab\build\mrag.dir\Release\main.obj
+D:\lab\ooplab\src\config.cc;D:\lab\ooplab\build\mrag.dir\Release\config.obj
+D:\lab\ooplab\src\chunk.cc;D:\lab\ooplab\build\mrag.dir\Release\chunk.obj
+D:\lab\ooplab\src\document.cc;D:\lab\ooplab\build\mrag.dir\Release\document.obj
+D:\lab\ooplab\src\vectordatabase.cc;D:\lab\ooplab\build\mrag.dir\Release\vectordatabase.obj
+D:\lab\ooplab\src\llamamodel.cc;D:\lab\ooplab\build\mrag.dir\Release\llamamodel.obj
+D:\lab\ooplab\src\embeddingengine.cc;D:\lab\ooplab\build\mrag.dir\Release\embeddingengine.obj
+D:\lab\ooplab\src\generationengine.cc;D:\lab\ooplab\build\mrag.dir\Release\generationengine.obj
+D:\lab\ooplab\src\mragapp.cc;D:\lab\ooplab\build\mrag.dir\Release\mragapp.obj

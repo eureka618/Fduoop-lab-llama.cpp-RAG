@@ -1,0 +1,10 @@
+^D:\LAB\OOPLAB\BUILD\_DEPS\NLOHMANN_JSON-SUBBUILD\CMAKEFILES\E2922ACB23372F8A84854B97CE64771F\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SD:/lab/ooplab/build/_deps/nlohmann_json-subbuild -BD:/lab/ooplab/build/_deps/nlohmann_json-subbuild --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/lab/ooplab/build/_deps/nlohmann_json-subbuild/nlohmann_json-populate.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

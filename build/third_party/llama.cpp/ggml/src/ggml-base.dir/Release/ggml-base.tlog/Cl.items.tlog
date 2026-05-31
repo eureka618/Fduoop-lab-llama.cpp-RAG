@@ -1,0 +1,9 @@
+D:\lab\ooplab\third_party\llama.cpp\ggml\src\ggml.c;D:\lab\ooplab\build\third_party\llama.cpp\ggml\src\ggml-base.dir\Release\ggml.c.obj
+D:\lab\ooplab\third_party\llama.cpp\ggml\src\ggml.cpp;D:\lab\ooplab\build\third_party\llama.cpp\ggml\src\ggml-base.dir\Release\ggml.cpp.obj
+D:\lab\ooplab\third_party\llama.cpp\ggml\src\ggml-alloc.c;D:\lab\ooplab\build\third_party\llama.cpp\ggml\src\ggml-base.dir\Release\ggml-alloc.obj
+D:\lab\ooplab\third_party\llama.cpp\ggml\src\ggml-backend.cpp;D:\lab\ooplab\build\third_party\llama.cpp\ggml\src\ggml-base.dir\Release\ggml-backend.obj
+D:\lab\ooplab\third_party\llama.cpp\ggml\src\ggml-backend-meta.cpp;D:\lab\ooplab\build\third_party\llama.cpp\ggml\src\ggml-base.dir\Release\ggml-backend-meta.obj
+D:\lab\ooplab\third_party\llama.cpp\ggml\src\ggml-opt.cpp;D:\lab\ooplab\build\third_party\llama.cpp\ggml\src\ggml-base.dir\Release\ggml-opt.obj
+D:\lab\ooplab\third_party\llama.cpp\ggml\src\ggml-threading.cpp;D:\lab\ooplab\build\third_party\llama.cpp\ggml\src\ggml-base.dir\Release\ggml-threading.obj
+D:\lab\ooplab\third_party\llama.cpp\ggml\src\ggml-quants.c;D:\lab\ooplab\build\third_party\llama.cpp\ggml\src\ggml-base.dir\Release\ggml-quants.obj
+D:\lab\ooplab\third_party\llama.cpp\ggml\src\gguf.cpp;D:\lab\ooplab\build\third_party\llama.cpp\ggml\src\ggml-base.dir\Release\gguf.obj

@@ -1,0 +1,10 @@
+^D:\LAB\OOPLAB\THIRD_PARTY\LLAMA.CPP\GGML\SRC\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SD:/lab/ooplab -BD:/lab/ooplab/build --check-stamp-file D:/lab/ooplab/build/third_party/llama.cpp/ggml/src/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

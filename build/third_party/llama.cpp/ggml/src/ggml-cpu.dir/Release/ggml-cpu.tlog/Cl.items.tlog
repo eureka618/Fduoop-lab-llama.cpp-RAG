@@ -1,0 +1,15 @@
+D:\lab\ooplab\third_party\llama.cpp\ggml\src\ggml-cpu\ggml-cpu.c;D:\lab\ooplab\build\third_party\llama.cpp\ggml\src\ggml-cpu.dir\Release\ggml-cpu\ggml-cpu.c.obj
+D:\lab\ooplab\third_party\llama.cpp\ggml\src\ggml-cpu\ggml-cpu.cpp;D:\lab\ooplab\build\third_party\llama.cpp\ggml\src\ggml-cpu.dir\Release\ggml-cpu\ggml-cpu.cpp.obj
+D:\lab\ooplab\third_party\llama.cpp\ggml\src\ggml-cpu\repack.cpp;D:\lab\ooplab\build\third_party\llama.cpp\ggml\src\ggml-cpu.dir\Release\ggml-cpu\repack.cpp.obj
+D:\lab\ooplab\third_party\llama.cpp\ggml\src\ggml-cpu\hbm.cpp;D:\lab\ooplab\build\third_party\llama.cpp\ggml\src\ggml-cpu.dir\Release\hbm.obj
+D:\lab\ooplab\third_party\llama.cpp\ggml\src\ggml-cpu\quants.c;D:\lab\ooplab\build\third_party\llama.cpp\ggml\src\ggml-cpu.dir\Release\ggml-cpu\quants.c.obj
+D:\lab\ooplab\third_party\llama.cpp\ggml\src\ggml-cpu\traits.cpp;D:\lab\ooplab\build\third_party\llama.cpp\ggml\src\ggml-cpu.dir\Release\traits.obj
+D:\lab\ooplab\third_party\llama.cpp\ggml\src\ggml-cpu\amx\amx.cpp;D:\lab\ooplab\build\third_party\llama.cpp\ggml\src\ggml-cpu.dir\Release\amx.obj
+D:\lab\ooplab\third_party\llama.cpp\ggml\src\ggml-cpu\amx\mmq.cpp;D:\lab\ooplab\build\third_party\llama.cpp\ggml\src\ggml-cpu.dir\Release\mmq.obj
+D:\lab\ooplab\third_party\llama.cpp\ggml\src\ggml-cpu\binary-ops.cpp;D:\lab\ooplab\build\third_party\llama.cpp\ggml\src\ggml-cpu.dir\Release\binary-ops.obj
+D:\lab\ooplab\third_party\llama.cpp\ggml\src\ggml-cpu\unary-ops.cpp;D:\lab\ooplab\build\third_party\llama.cpp\ggml\src\ggml-cpu.dir\Release\unary-ops.obj
+D:\lab\ooplab\third_party\llama.cpp\ggml\src\ggml-cpu\vec.cpp;D:\lab\ooplab\build\third_party\llama.cpp\ggml\src\ggml-cpu.dir\Release\vec.obj
+D:\lab\ooplab\third_party\llama.cpp\ggml\src\ggml-cpu\ops.cpp;D:\lab\ooplab\build\third_party\llama.cpp\ggml\src\ggml-cpu.dir\Release\ops.obj
+D:\lab\ooplab\third_party\llama.cpp\ggml\src\ggml-cpu\llamafile\sgemm.cpp;D:\lab\ooplab\build\third_party\llama.cpp\ggml\src\ggml-cpu.dir\Release\sgemm.obj
+D:\lab\ooplab\third_party\llama.cpp\ggml\src\ggml-cpu\arch\x86\quants.c;D:\lab\ooplab\build\third_party\llama.cpp\ggml\src\ggml-cpu.dir\Release\ggml-cpu\arch\x86\quants.c.obj
+D:\lab\ooplab\third_party\llama.cpp\ggml\src\ggml-cpu\arch\x86\repack.cpp;D:\lab\ooplab\build\third_party\llama.cpp\ggml\src\ggml-cpu.dir\Release\ggml-cpu\arch\x86\repack.cpp.obj

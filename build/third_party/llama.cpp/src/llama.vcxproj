@@ -1,0 +1,522 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{984CFBF9-91CB-34B9-9F99-1D583F5363C8}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>llama</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\lab\ooplab\build\bin\Debug\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">llama.dir\Debug\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">llama</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">.dll</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\lab\ooplab\build\bin\Release\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">llama.dir\Release\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">llama</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Release|x64'">.dll</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\lab\ooplab\build\bin\MinSizeRel\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">llama.dir\MinSizeRel\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">llama</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">.dll</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\lab\ooplab\build\bin\RelWithDebInfo\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">llama.dir\RelWithDebInfo\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">llama</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">.dll</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</GenerateManifest>
+  </PropertyGroup>
+  <PropertyGroup />
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\lab\ooplab\third_party\llama.cpp\src\.;D:\lab\ooplab\third_party\llama.cpp\src\..\include;D:\lab\ooplab\third_party\llama.cpp\ggml\src\..\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /utf-8 /bigobj</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <InlineFunctionExpansion>Disabled</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>Disabled</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SupportJustMyCode></SupportJustMyCode>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;LLAMA_BUILD;LLAMA_SHARED;_CRT_SECURE_NO_WARNINGS;GGML_USE_CPU;GGML_SHARED;GGML_BACKEND_SHARED;CMAKE_INTDIR="Debug";llama_EXPORTS</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_DEBUG;_WINDOWS;LLAMA_BUILD;LLAMA_SHARED;_CRT_SECURE_NO_WARNINGS;GGML_USE_CPU;GGML_SHARED;GGML_BACKEND_SHARED;CMAKE_INTDIR=\"Debug\";llama_EXPORTS</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\lab\ooplab\third_party\llama.cpp\src\.;D:\lab\ooplab\third_party\llama.cpp\src\..\include;D:\lab\ooplab\third_party\llama.cpp\ggml\src\..\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\lab\ooplab\third_party\llama.cpp\src\.;D:\lab\ooplab\third_party\llama.cpp\src\..\include;D:\lab\ooplab\third_party\llama.cpp\ggml\src\..\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>..\ggml\src\Debug\ggml.lib;..\ggml\src\Debug\ggml-cpu.lib;..\ggml\src\Debug\ggml-base.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImportLibrary>D:/lab/ooplab/build/third_party/llama.cpp/src/Debug/llama.lib</ImportLibrary>
+      <ProgramDataBaseFile>D:/lab/ooplab/build/bin/Debug/llama.pdb</ProgramDataBaseFile>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\lab\ooplab\third_party\llama.cpp\src\.;D:\lab\ooplab\third_party\llama.cpp\src\..\include;D:\lab\ooplab\third_party\llama.cpp\ggml\src\..\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /utf-8 /bigobj</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SupportJustMyCode></SupportJustMyCode>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;LLAMA_BUILD;LLAMA_SHARED;_CRT_SECURE_NO_WARNINGS;GGML_USE_CPU;GGML_SHARED;GGML_BACKEND_SHARED;CMAKE_INTDIR="Release";llama_EXPORTS</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;LLAMA_BUILD;LLAMA_SHARED;_CRT_SECURE_NO_WARNINGS;GGML_USE_CPU;GGML_SHARED;GGML_BACKEND_SHARED;CMAKE_INTDIR=\"Release\";llama_EXPORTS</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\lab\ooplab\third_party\llama.cpp\src\.;D:\lab\ooplab\third_party\llama.cpp\src\..\include;D:\lab\ooplab\third_party\llama.cpp\ggml\src\..\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\lab\ooplab\third_party\llama.cpp\src\.;D:\lab\ooplab\third_party\llama.cpp\src\..\include;D:\lab\ooplab\third_party\llama.cpp\ggml\src\..\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>..\ggml\src\Release\ggml.lib;..\ggml\src\Release\ggml-cpu.lib;..\ggml\src\Release\ggml-base.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImportLibrary>D:/lab/ooplab/build/third_party/llama.cpp/src/Release/llama.lib</ImportLibrary>
+      <ProgramDataBaseFile>D:/lab/ooplab/build/bin/Release/llama.pdb</ProgramDataBaseFile>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\lab\ooplab\third_party\llama.cpp\src\.;D:\lab\ooplab\third_party\llama.cpp\src\..\include;D:\lab\ooplab\third_party\llama.cpp\ggml\src\..\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /utf-8 /bigobj</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MinSpace</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SupportJustMyCode></SupportJustMyCode>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;LLAMA_BUILD;LLAMA_SHARED;_CRT_SECURE_NO_WARNINGS;GGML_USE_CPU;GGML_SHARED;GGML_BACKEND_SHARED;CMAKE_INTDIR="MinSizeRel";llama_EXPORTS</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;LLAMA_BUILD;LLAMA_SHARED;_CRT_SECURE_NO_WARNINGS;GGML_USE_CPU;GGML_SHARED;GGML_BACKEND_SHARED;CMAKE_INTDIR=\"MinSizeRel\";llama_EXPORTS</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\lab\ooplab\third_party\llama.cpp\src\.;D:\lab\ooplab\third_party\llama.cpp\src\..\include;D:\lab\ooplab\third_party\llama.cpp\ggml\src\..\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\lab\ooplab\third_party\llama.cpp\src\.;D:\lab\ooplab\third_party\llama.cpp\src\..\include;D:\lab\ooplab\third_party\llama.cpp\ggml\src\..\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>..\ggml\src\MinSizeRel\ggml.lib;..\ggml\src\MinSizeRel\ggml-cpu.lib;..\ggml\src\MinSizeRel\ggml-base.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImportLibrary>D:/lab/ooplab/build/third_party/llama.cpp/src/MinSizeRel/llama.lib</ImportLibrary>
+      <ProgramDataBaseFile>D:/lab/ooplab/build/bin/MinSizeRel/llama.pdb</ProgramDataBaseFile>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\lab\ooplab\third_party\llama.cpp\src\.;D:\lab\ooplab\third_party\llama.cpp\src\..\include;D:\lab\ooplab\third_party\llama.cpp\ggml\src\..\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /utf-8 /bigobj</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SupportJustMyCode></SupportJustMyCode>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;LLAMA_BUILD;LLAMA_SHARED;_CRT_SECURE_NO_WARNINGS;GGML_USE_CPU;GGML_SHARED;GGML_BACKEND_SHARED;CMAKE_INTDIR="RelWithDebInfo";llama_EXPORTS</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;LLAMA_BUILD;LLAMA_SHARED;_CRT_SECURE_NO_WARNINGS;GGML_USE_CPU;GGML_SHARED;GGML_BACKEND_SHARED;CMAKE_INTDIR=\"RelWithDebInfo\";llama_EXPORTS</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\lab\ooplab\third_party\llama.cpp\src\.;D:\lab\ooplab\third_party\llama.cpp\src\..\include;D:\lab\ooplab\third_party\llama.cpp\ggml\src\..\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\lab\ooplab\third_party\llama.cpp\src\.;D:\lab\ooplab\third_party\llama.cpp\src\..\include;D:\lab\ooplab\third_party\llama.cpp\ggml\src\..\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>..\ggml\src\RelWithDebInfo\ggml.lib;..\ggml\src\RelWithDebInfo\ggml-cpu.lib;..\ggml\src\RelWithDebInfo\ggml-base.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImportLibrary>D:/lab/ooplab/build/third_party/llama.cpp/src/RelWithDebInfo/llama.lib</ImportLibrary>
+      <ProgramDataBaseFile>D:/lab/ooplab/build/bin/RelWithDebInfo/llama.pdb</ProgramDataBaseFile>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\lab\ooplab\third_party\llama.cpp\src\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule D:/lab/ooplab/third_party/llama.cpp/src/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SD:/lab/ooplab -BD:/lab/ooplab/build --check-stamp-file D:/lab/ooplab/build/third_party/llama.cpp/src/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\lab\ooplab\build\third_party\llama.cpp\src\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule D:/lab/ooplab/third_party/llama.cpp/src/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SD:/lab/ooplab -BD:/lab/ooplab/build --check-stamp-file D:/lab/ooplab/build/third_party/llama.cpp/src/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\lab\ooplab\build\third_party\llama.cpp\src\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule D:/lab/ooplab/third_party/llama.cpp/src/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SD:/lab/ooplab -BD:/lab/ooplab/build --check-stamp-file D:/lab/ooplab/build/third_party/llama.cpp/src/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\lab\ooplab\build\third_party\llama.cpp\src\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule D:/lab/ooplab/third_party/llama.cpp/src/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SD:/lab/ooplab -BD:/lab/ooplab/build --check-stamp-file D:/lab/ooplab/build/third_party/llama.cpp/src/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\lab\ooplab\build\third_party\llama.cpp\src\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="D:\lab\ooplab\third_party\llama.cpp\include\llama.h" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\llama.cpp">
+      <ObjectFileName>$(IntDir)/llama.cpp.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\llama-adapter.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\llama-arch.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\llama-batch.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\llama-chat.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\llama-context.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\llama-cparams.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\llama-grammar.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\llama-graph.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\llama-hparams.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\llama-impl.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\llama-io.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\llama-kv-cache.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\llama-kv-cache-iswa.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\llama-memory.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\llama-memory-hybrid.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\llama-memory-hybrid-iswa.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\llama-memory-recurrent.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\llama-mmap.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\llama-model-loader.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\llama-model-saver.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\llama-model.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\llama-quant.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\llama-sampler.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\llama-vocab.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\unicode-data.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\unicode.cpp" />
+    <ClInclude Include="D:\lab\ooplab\third_party\llama.cpp\src\unicode.h" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\afmoe.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\apertus.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\arcee.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\arctic.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\arwkv7.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\baichuan.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\bailingmoe.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\bailingmoe2.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\bert.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\bitnet.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\bloom.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\chameleon.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\chatglm.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\codeshell.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\cogvlm.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\cohere2.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\command-r.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\dbrx.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\deci.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\deepseek.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\deepseek2.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\deepseek2ocr.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\delta-net-base.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\dots1.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\dream.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\ernie4-5-moe.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\ernie4-5.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\eurobert.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\exaone-moe.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\exaone.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\exaone4.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\falcon-h1.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\falcon.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\gemma-embedding.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\gemma.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\gemma2.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\gemma3.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\gemma3n.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\gemma4.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\glm-dsa.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\glm4-moe.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\glm4.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\gpt2.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\gptneox.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\granite-hybrid.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\granite-moe.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\granite.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\grok.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\grovemoe.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\hunyuan-dense.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\hunyuan-moe.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\hunyuan-vl.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\internlm2.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\jais.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\jais2.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\jamba.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\jina-bert-v2.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\jina-bert-v3.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\kimi-linear.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\lfm2.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\lfm2moe.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\llada-moe.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\llada.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\llama-embed.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\llama.cpp">
+      <ObjectFileName>$(IntDir)/models/llama.cpp.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\llama4.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\maincoder.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\mamba-base.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\mamba.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\mamba2.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\mimo2.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\minicpm.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\minicpm3.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\minimax-m2.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\mistral3.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\mistral4.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\modern-bert.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\mpt.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\nemotron-h-moe.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\nemotron-h.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\nemotron.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\neo-bert.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\nomic-bert-moe.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\nomic-bert.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\olmo.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\olmo2.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\olmoe.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\openai-moe.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\openelm.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\orion.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\paddleocr.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\pangu-embed.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\phi2.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\phi3.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\phimoe.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\plamo.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\plamo2.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\plamo3.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\plm.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\qwen.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\qwen2.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\qwen2moe.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\qwen2vl.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\qwen3.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\qwen35.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\qwen35moe.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\qwen3moe.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\qwen3next.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\qwen3vl.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\qwen3vlmoe.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\refact.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\rnd1.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\rwkv6-base.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\rwkv6.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\rwkv6qwen2.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\rwkv7-base.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\rwkv7.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\seed-oss.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\smallthinker.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\smollm3.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\stablelm.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\starcoder.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\starcoder2.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\step35.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\t5.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\t5encoder.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\wavtokenizer-dec.cpp" />
+    <ClCompile Include="D:\lab\ooplab\third_party\llama.cpp\src\models\xverse.cpp" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="D:\lab\ooplab\build\ZERO_CHECK.vcxproj">
+      <Project>{3AE61E2F-34EA-3ADB-A0AA-3BBC1C2FB86F}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+    <ProjectReference Include="D:\lab\ooplab\build\third_party\llama.cpp\ggml\src\ggml.vcxproj">
+      <Project>{A839A931-04B7-3158-AE71-99E95EE5F2C5}</Project>
+      <Name>ggml</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\lab\ooplab\build\third_party\llama.cpp\ggml\src\ggml-base.vcxproj">
+      <Project>{5004CD37-CCE9-3F03-AD3B-215ED7A78F2A}</Project>
+      <Name>ggml-base</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\lab\ooplab\build\third_party\llama.cpp\ggml\src\ggml-cpu.vcxproj">
+      <Project>{06DD6DA0-8040-31BB-91BE-30619BCA1C37}</Project>
+      <Name>ggml-cpu</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

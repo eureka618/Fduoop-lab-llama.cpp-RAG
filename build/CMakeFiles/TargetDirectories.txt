@@ -1,0 +1,17 @@
+D:/lab/ooplab/build/CMakeFiles/mrag.dir
+D:/lab/ooplab/build/CMakeFiles/INSTALL.dir
+D:/lab/ooplab/build/CMakeFiles/ALL_BUILD.dir
+D:/lab/ooplab/build/CMakeFiles/ZERO_CHECK.dir
+D:/lab/ooplab/build/third_party/json/CMakeFiles/INSTALL.dir
+D:/lab/ooplab/build/third_party/json/CMakeFiles/ALL_BUILD.dir
+D:/lab/ooplab/build/third_party/llama.cpp/CMakeFiles/INSTALL.dir
+D:/lab/ooplab/build/third_party/llama.cpp/CMakeFiles/ALL_BUILD.dir
+D:/lab/ooplab/build/third_party/llama.cpp/ggml/CMakeFiles/INSTALL.dir
+D:/lab/ooplab/build/third_party/llama.cpp/ggml/CMakeFiles/ALL_BUILD.dir
+D:/lab/ooplab/build/third_party/llama.cpp/ggml/src/CMakeFiles/ggml-base.dir
+D:/lab/ooplab/build/third_party/llama.cpp/ggml/src/CMakeFiles/ggml.dir
+D:/lab/ooplab/build/third_party/llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir
+D:/lab/ooplab/build/third_party/llama.cpp/ggml/src/CMakeFiles/INSTALL.dir
+D:/lab/ooplab/build/third_party/llama.cpp/ggml/src/ggml-cpu/CMakeFiles/INSTALL.dir
+D:/lab/ooplab/build/third_party/llama.cpp/src/CMakeFiles/llama.dir
+D:/lab/ooplab/build/third_party/llama.cpp/src/CMakeFiles/INSTALL.dir
